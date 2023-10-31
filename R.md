@@ -2,18 +2,18 @@ React remix
 
 UX
 Lighthouse :
-* 
-* 		Snelle Laadtijden: Remix zorgt ervoor dat de website heel snel opent. Dat betekent dat je niet lang hoeft te wachten voordat de pagina verschijnt. Het is net als toveren: de pagina verschijnt bijna meteen!
 
-* 		Gebruik van Minder Computerkracht: Remix zorgt ervoor dat de website niet te zwaar is voor oudere smartphones of tablets. Dus zelfs als je een ouder apparaat hebt, zal de website nog steeds soepel werken zonder vast te lopen.
+* Snelle Laadtijden: Remix zorgt ervoor dat de website heel snel opent. Dat betekent dat je niet lang hoeft te wachten voordat de pagina verschijnt. Het is net als toveren: de pagina verschijnt bijna meteen!
 
-* 		Snel Toegang tot Belangrijke Informatie: Terwijl de pagina nog aan het laden is, laat Remix je al een deel van de informatie zien. Dus als je op zoek bent naar iets specifieks, kun je dat snel vinden, zelfs als de hele pagina nog niet helemaal klaar is.
+* Gebruik van Minder Computerkracht: Remix zorgt ervoor dat de website niet te zwaar is voor oudere smartphones of tablets. Dus zelfs als je een ouder apparaat hebt, zal de website nog steeds soepel werken zonder vast te lopen.
 
-* 		Goed Vindbaar voor Zoekmachines: Remix zorgt ervoor dat zoekmachines zoals Google de website gemakkelijk kunnen begrijpen. Hierdoor kunnen mensen de website snel vinden als ze naar iets specifieks zoeken.
+* Snel Toegang tot Belangrijke Informatie: Terwijl de pagina nog aan het laden is, laat Remix je al een deel van de informatie zien. Dus als je op zoek bent naar iets specifieks, kun je dat snel vinden, zelfs als de hele pagina nog niet helemaal klaar is.
 
-* 		Makkelijke Navigatie: Remix maakt de menu's en knoppen op de website heel duidelijk, zodat je gemakkelijk kunt vinden wat je zoekt. Je raakt niet verdwaald in verwarrende menu's.
+* Goed Vindbaar voor Zoekmachines: Remix zorgt ervoor dat zoekmachines zoals Google de website gemakkelijk kunnen begrijpen. Hierdoor kunnen mensen de website snel vinden als ze naar iets specifieks zoeken.
 
-* 		Leuke en Interactieve Ervaring: Met Remix kunnen ontwikkelaars coole dingen toevoegen aan de website, zoals bewegende plaatjes of updates die meteen verschijnen. Hierdoor wordt de website leuker en interessanter om te gebruiken.
+* Makkelijke Navigatie: Remix maakt de menu's en knoppen op de website heel duidelijk, zodat je gemakkelijk kunt vinden wat je zoekt. Je raakt niet verdwaald in verwarrende menu's.
+
+* Leuke en Interactieve Ervaring: Met Remix kunnen ontwikkelaars coole dingen toevoegen aan de website, zoals bewegende plaatjes of updates die meteen verschijnen. Hierdoor wordt de website leuker en interessanter om te gebruiken.
 
 Dus, dankzij Remix wordt het bezoeken van websites als een magisch avontuur: snel, gemakkelijk te gebruiken en vol leuke verrassingen! 😊
 
